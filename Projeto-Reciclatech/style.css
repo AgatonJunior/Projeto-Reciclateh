@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  list-style: none;
+  text-decoration: none;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  height: 14vh;
+  margin: 0 15px;
+  border-bottom: solid 2px #B4AEAE;
+}
+@media (max-width: 950px) {
+  header {
+    border: solid 2px red;
+    margin: 0 15px;
+  }
+}
+@media (max-width: 675px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    margin: 15px;
+    gap: 15px;
+  }
+}
+header div {
+  display: flex;
+  align-items: center;
+  width: 20%;
+  justify-content: space-around;
+  border: solid 2 px aqua;
+}
+@media (max-width: 675px) {
+  header div {
+    width: 100%;
+    justify-content: center;
+    gap: 2px;
+  }
+}
+header div h1 {
+  font-size: 2.5rem;
+  color: #1F2937;
+}
+@media (max-width: 950px) {
+  header div h1 {
+    font-size: 2.5rem;
+  }
+}
+
+.navbar {
+  width: 40%;
+}
+@media (max-width: 950px) {
+  .navbar {
+    width: 55%;
+  }
+}
+@media (max-width: 675px) {
+  .navbar {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+.navbar ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+@media (max-width: 950px) {
+  .navbar ul {
+    gap: 15px;
+  }
+}
+@media (max-width: 675px) {
+  .navbar ul {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+.navbar ul li {
+  height: 7vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.navbar ul li a {
+  color: #4B5563;
+  font-size: 0.8rem;
+}
+@media (max-width: 950px) {
+  .navbar ul li a {
+    font-size: 0.4rem;
+  }
+}
+
+.btnverde {
+  background-color: #21C05C;
+  border: #21C05C;
+  height: 10vh;
+  width: 40%;
+  border-radius: 10px;
+}
+@media (max-width: 950px) {
+  .btnverde {
+    font-size: 2rem;
+    width: 35%;
+  }
+}
+.btnverde .link {
+  color: #F0FDF4;
+}
+
+.primeiraSection {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  margin: 1%;
+}
+.primeiraSection section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  width: 50%;
+  align-items: center;
+}
+.primeiraSection section h2 {
+  font-size: 54px;
+  color: #1F2937;
+  width: 90%;
+}
+.primeiraSection section p {
+  font-size: 18px;
+  width: 90%;
+  color: #4B5563;
+}
+
+.Boxbtn {
+  width: 90%;
+  display: flex;
+  gap: 50px;
+}
+.Boxbtn button {
+  border: none;
+  padding: 15px 40px;
+  border: solid 2px rgb(0, 58, 128);
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+}
+.Boxbtn .btnVerde {
+  background-color: #16A34A;
+  color: #F0FDF4;
+  border: solid 2px #16A34A;
+}
+.Boxbtn .btnBranco {
+  background-color: #F0FDF4;
+  border: solid 2px #2563EB;
+  color: #2563EB;
+}/*# sourceMappingURL=style.css.map */
