@@ -12,18 +12,18 @@ header {
   display: flex;
   justify-content: space-between;
   height: 14vh;
-  margin: 0 15px;
+  margin: 15px;
   border-bottom: solid 2px #B4AEAE;
 }
 @media (max-width: 950px) {
   header {
-    border: solid 2px red;
     margin: 0 15px;
   }
 }
 @media (max-width: 675px) {
   header {
     flex-direction: column;
+    flex-wrap: wrap;
     height: auto;
     margin: 15px;
     gap: 15px;
@@ -78,10 +78,10 @@ header div h1 {
     gap: 15px;
   }
 }
-@media (max-width: 675px) {
+@media (max-width: 655px) {
   .navbar ul {
-    width: 100%;
-    margin-bottom: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
   }
 }
 .navbar ul li {
@@ -90,13 +90,23 @@ header div h1 {
   align-items: center;
   justify-content: center;
 }
+@media (max-width: 950px) {
+  .navbar ul li {
+    font-size: 2.5rem;
+  }
+}
 .navbar ul li a {
   color: #4B5563;
   font-size: 0.8rem;
 }
 @media (max-width: 950px) {
   .navbar ul li a {
-    font-size: 0.4rem;
+    font-size: 1rem;
+  }
+}
+@media (max-width: 755px) {
+  .navbar ul li a {
+    font-size: 1rem;
   }
 }
 
@@ -113,15 +123,29 @@ header div h1 {
     width: 35%;
   }
 }
+@media (max-width: 745px) {
+  .btnverde {
+    font-size: 0.9rem;
+    width: 60%;
+  }
+}
 .btnverde .link {
   color: #F0FDF4;
 }
 
 .primeiraSection {
+  border: solid 2px yellow;
   display: flex;
   justify-content: space-between;
-  padding: 0 20px;
-  margin: 1%;
+  align-items: center;
+  padding: 10 20px;
+  margin: 1.5%;
+}
+@media (max-width: 950px) {
+  .primeiraSection {
+    flex-direction: column;
+    text-align: center;
+  }
 }
 .primeiraSection section {
   display: flex;
@@ -130,21 +154,62 @@ header div h1 {
   width: 50%;
   align-items: center;
 }
+@media (max-width: 950px) {
+  .primeiraSection section {
+    width: 90%;
+  }
+}
 .primeiraSection section h2 {
-  font-size: 54px;
+  font-size: 55px;
   color: #1F2937;
-  width: 90%;
+  width: 89%;
+}
+@media (max-width: 955px) {
+  .primeiraSection section h2 {
+    font-size: 2rem;
+    width: 80%;
+  }
+}
+@media (max-width: 675px) {
+  .primeiraSection section h2 {
+    width: 100%;
+  }
 }
 .primeiraSection section p {
   font-size: 18px;
   width: 90%;
   color: #4B5563;
 }
+@media (max-width: 955px) {
+  .primeiraSection section {
+    font-size: 2rem;
+    width: 80%;
+  }
+}
+@media (max-width: 675px) {
+  .primeiraSection section {
+    width: 90%;
+  }
+}
+@media (max-width: 995px) {
+  .primeiraSection .imgPrincipal {
+    width: 50vw;
+  }
+}
 
 .Boxbtn {
   width: 90%;
   display: flex;
   gap: 50px;
+}
+@media (max-width: 995px) {
+  .Boxbtn {
+    width: 100%;
+    align-items: center;
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+  }
 }
 .Boxbtn button {
   border: none;
@@ -153,6 +218,15 @@ header div h1 {
   display: flex;
   align-items: center;
   border-radius: 6px;
+  gap: 5px;
+}
+@media (max-width: 955px) {
+  .Boxbtn button {
+    width: 50%;
+    height: 55px;
+    font-size: 1rem;
+    justify-content: center;
+  }
 }
 .Boxbtn .btnVerde {
   background-color: #16A34A;
@@ -163,4 +237,43 @@ header div h1 {
   background-color: #F0FDF4;
   border: solid 2px #2563EB;
   color: #2563EB;
+}
+
+.dadosNumericos {
+  height: 10vh;
+  background-color: #F3F5F8;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+@media (max-width: 162px) {
+  .dadosNumericos {
+    flex-wrap: wrap;
+  }
+}
+.dadosNumericos div {
+  text-align: center;
+}
+.dadosNumericos h2 {
+  color: #16A34A;
+  font-size: 2rem;
+}
+@media (max-width: 491px) {
+  .dadosNumericos h2 {
+    font-size: 1.5rem;
+  }
+}
+.dadosNumericos p {
+  color: #4B5563;
+}
+@media (max-width: 491px) {
+  .dadosNumericos p {
+    font-size: 0.9rem;
+  }
+}
+
+article {
+  border: solid 2px purple;
+  display: flex;
+  flex-direction: column;
 }/*# sourceMappingURL=style.css.map */
